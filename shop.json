@@ -1,6 +1,6 @@
 {
-  "version": "1.46.1",
+  "version": "1.46.2",
   "min_version": "1.43.0",
-  "notes": "A better request page for your guests: your night's name up top, requests left, and each request's status.",
-  "url": "https://github.com/yashychawda-arch/dj-master-releases/releases/tag/shop-v1.46.1"
+  "notes": "Lighter on memory: tempo and key are read in a helper that gives its memory back, and each song reads in about half the time.",
+  "url": "https://github.com/yashychawda-arch/dj-master-releases/releases/tag/shop-v1.46.2"
 }
